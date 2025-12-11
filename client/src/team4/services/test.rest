@@ -1,0 +1,332 @@
+
+
+POST https://todu.mn/bs/lms/v1/token/email
+Content-Type: application/json
+Accept: application/json
+  
+{
+  "email": "User@must.edu.mn",
+  "password": 123
+}
+
+###
+POST https://todu.mn/bs/lms/v1/token/email
+Content-Type: application/json
+Accept: application/json
+  
+{
+  "email": "b232270004@must.edu.mn",
+  "password": 123
+}
+
+
+###
+POST https://todu.mn/bs/lms/v1/token/email
+Content-Type: application/json
+Accept: application/json
+
+{
+  "email": "teacher@must.edu.mn",
+  "password": 123
+}
+
+
+
+###
+POST https://todu.mn/bs/lms/v1/token/email
+Content-Type: application/json
+Accept: application/json
+
+{
+  "email": "bagsh@must.edu.mn",
+  "password": 123
+}
+
+###
+DELETE https://todu.mn/bs/lms/v1/schools/2/users/42
+Accept: application/json
+Authorization: Bearer 47bpZQ5M55BTJt0LuWB3VA
+
+###
+PUT https://todu.mn/bs/lms/v1/courses/108/users/43
+Content-Type: application/json
+Accept: application/json
+Authorization: Bearer Zbkn98izFne00Z632W0Ocg
+
+{
+    "group_id": 61,
+    "role_id": 50
+}
+
+###
+GET https://todu.mn/bs/lms/v1/courses/108/groups
+Content-Type: application/json
+Accept: application/json
+Authorization: Bearer Zbkn98izFne00Z632W0Ocg
+
+###
+GET https://todu.mn/bs/lms/v1/groups/61
+Content-Type: application/json
+Accept: application/json
+Authorization: Bearer Zbkn98izFne00Z632W0Ocg
+
+
+###
+POST https://todu.mn/bs/lms/v1/courses/108/users
+Content-Type: application/json
+Accept: application/json
+Authorization: Bearer Zbkn98izFne00Z632W0Ocg
+
+{
+
+  "role_id": 50,
+  "user_id": 43
+}
+###
+GET https://todu.mn/bs/lms/v1/schools/2/courses
+Authorization: Bearer Zbkn98izFne00Z632W0Ocg
+Content-Type: application/json
+Accept: application/json
+
+
+###
+POST https://todu.mn/bs/lms/v1/token/email
+Content-Type: application/json
+Accept: application/json
+
+{
+  "email": "admin@must.edu.mn",
+  "password": "123"
+}
+
+
+###
+POST https://todu.mn/bs/lms/v1/token/email
+Content-Type: application/json
+Accept: application/json
+
+{
+  "email": "admin@must.edu.mn",
+  "password": "123"
+}
+
+###
+GET https://todu.mn/bs/lms/v1/schools/2/users?limit=2&role_id=50
+Authorization: Bearer 47bpZQ5M55BTJt0LuWB3VA
+Content-Type: application/json
+Accept: application/json
+
+
+###
+GET https://todu.mn/bs/lms/v1/users/me
+Authorization: Bearer 8LARhXoPuC8gKR0zUOW4Bw
+Content-Type: application/json
+Accept: application/json
+
+###
+GET https://todu.mn/bs/lms/v1/users/568/schools
+Authorization: Bearer ep3hRH3LkmQgIdnMZ9KvBw
+Content-Type: application/json
+Accept: application/json
+
+###
+GET https://todu.mn/bs/lms/v1/schools
+Authorization: Bearer ep3hRH3LkmQgIdnMZ9KvBw
+Content-Type: application/json
+Accept: application/json
+
+
+
+
+###
+GET https://todu.mn/bs/lms/v1/roles
+Authorization: Bearer mc3B0rxff6jItaDlrcP__Q
+Content-Type: application/json
+Accept: application/json
+
+
+GET https://todu.mn/bs/lms/v1/courses/
+Content-Type: application/json
+Accept: application/json
+Authorization: Bearer W0SHfF1BaPflLpEyjmj_nQ
+
+
+
+###
+GET https://todu.mn/bs/lms/v1/categories/1
+Content-Type: application/json
+Accept: application/json
+Authorization: Bearer K4ChHGd3pcY0Af-1nNb4_w
+
+
+
+###
+POST https://todu.mn/bs/lms/v1/users
+Content-Type: application/json
+Accept: application/json
+Authorization: Bearer A8U9FJy0nkIXkc6hFGt6aw
+
+{
+  "email": "zochin.edu.mn",
+  "facebook_id": "",
+  "first_name": "zochin",
+  "last_name": "z",
+  "password": 123,
+  "phone": "99889988",
+  "username": "zochin",
+  "family_name": "--"
+}
+
+
+###
+POST https://todu.mn/bs/lms/v1/courses/200/groups
+Content-Type: application/json
+Accept: application/json
+Authorization: Bearer UCmpOWZhZxhgDAUxuX1thw
+
+{
+  "name": "7-7",
+  "priority": 1
+}
+
+
+###
+PUT https://todu.mn/bs/lms/v1/groups/41
+Content-Type: application/json
+Accept: application/json
+Authorization: Bearer UCmpOWZhZxhgDAUxuX1thw
+
+{
+    "course_id": "200",
+  "name": "8-6",
+  "priority": 1
+}
+
+###
+DELETE  https://todu.mn/bs/lms/v1/groups/82
+Accept: application/json
+Authorization: Bearer S8dV_mxknAu0Ow4a_5X6bQ
+
+
+
+
+
+###
+PUT https://todu.mn/bs/lms/v1/lessons/{lesson_id}
+Content-Type: application/json
+Accept: application/json
+Authorization: Bearer UCmpOWZhZxhgDAUxuX1thw
+
+{
+  "content": "",
+  "course_id": 200,
+  "is_attendable": 1,
+  "name": "shine ner",
+  "parent_id": null,
+  "point": 10,
+  "priority": 2,
+  "type_id": 4
+}
+
+
+###
+POST https://todu.mn/bs/lms/v1/courses/200/lessons
+Content-Type: application/json
+Accept: application/json
+Authorization: Bearer nwyVKKmn9wLAQTn5YvqtPA
+
+{
+  "content": null,
+  "is_attendable": true,
+  "name": "shine hicheel",
+  "parent_id": null,
+  "point": 1,
+  "priority": 1,
+  "type_id": 1
+}
+
+
+###
+POST https://todu.mn/bs/lms/v1/schools/41/users
+Content-Type: application/json
+Accept: application/json
+Authorization: Bearer otW0Rii6bVyVxNeiZJN7IQ
+
+{
+  "username" : "b222270015",
+  "role_id" : "50"
+}
+###
+POST https://todu.mn/bs/lms/v1/schools/2/users
+Content-Type: application/json
+Accept: application/json
+Authorization: Bearer mjdDgHtrHOXrPc6dimnxQQ
+
+{
+  "role_id": "40",
+  "username": "bagsh"
+}
+###
+POST https://todu.mn/bs/lms/v1/schools/1/users
+Content-Type: application/json
+Accept: application/json
+Authorization: Bearer QRP-FuR73Egpoe_INaK_TQ
+
+{
+  "role_id": "50",
+  "username": "b232270004"
+}
+
+###
+  PUT https://todu.mn/bs/lms/v1/users/me
+  Content-Type: application/json
+  Accept: application/json
+  Authorization: Bearer mjdDgHtrHOXrPc6dimnxQQ
+
+  {
+    "address_description": "string",
+    "building": "string",
+    "city_id": "string",
+    "current_user": "string",
+    "district_id": "string",
+    "door": "string",
+    "first_name": "string",
+    "last_name": "string",
+    "organization_name": "string",
+    "phone": "string",
+    "quarter": "string",
+    "registration_no": "string",
+    "section_id": "string",
+    "web": "string",
+    "x": "string",
+    "y": "string",
+    "zip": "string"
+  }
+
+
+###
+PUT https://todu.mn/bs/lms/v1/users/me/password
+Content-Type: application/json
+Accept: application/json
+Authorization: Bearer BohShcRv-foPo02tIErrcg
+
+{
+  "new_password": "123456",
+  "password": "123"
+}
+
+###
+DELETE https://todu.mn/bs/lms/v1/schools/41/users/568
+Authorization: Bearer GXo0qkjsWA3ytVE5oR4sRw
+
+###
+GET https://todu.mn/bs/lms/v1/schools/41/users
+Content-Type: application/json
+Accept: application/json
+Authorization: Bearer GXo0qkjsWA3ytVE5oR4sRw
+
+
+
+
+
+
